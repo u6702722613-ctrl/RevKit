@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "revkit"
+version = "0.1.0"
+description = "Toolkit da terminale per il reverse engineering di binari ELF (CTF / studio)"
+readme = "README.md"
+requires-python = ">=3.9"
+keywords = ["reverse-engineering", "elf", "ctf", "cli", "security"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+
+[project.scripts]
+revkit = "revkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["revkit*"]
